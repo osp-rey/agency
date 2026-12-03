@@ -1,0 +1,22 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-jobs {
+  overflow: hidden;
+  &__slider {
+    overflow: visible !important;
+
+    .swiper-slide {
+      box-sizing: border-box;
+      height: auto !important;
+
+      @include laptop {
+        width: 310px !important;
+      }
+
+      .card-job {
+        height: 100%;
+      }
+    }
+  }
+}

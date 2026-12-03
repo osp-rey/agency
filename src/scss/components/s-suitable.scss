@@ -1,0 +1,58 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-suitable {
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+
+    @include laptop-min {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+  &__item {
+  }
+  &__item-head {
+    margin-bottom: 30px;
+  }
+  &__item-content {
+    margin-top: 30px;
+    color: rgba(26, 31, 37, 0.8);
+    @include laptop-min {
+      margin-top: 20px;
+    }
+  }
+  &__item-spec {
+    .item-block {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+
+      font-weight: 500;
+      line-height: 100%;
+      color: rgba(26, 31, 37, 0.8);
+
+      border-bottom: 2px solid var(--wild);
+      &:first-child {
+        border-top: 2px solid var(--wild);
+      }
+
+      @include tablet {
+        padding: 14px 0px;
+        gap: 15px;
+      }
+    }
+    .item-icon {
+      display: block;
+      width: 45px;
+      flex-shrink: 0;
+
+      @include tablet {
+        width: 38px;
+      }
+    }
+  }
+}

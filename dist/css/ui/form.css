@@ -1,0 +1,134 @@
+.form-control {
+  width: 100%;
+}
+
+.input {
+  --background: white;
+  --border: var(--catskill-w);
+  --color: var(--black);
+  --placeholder: var(--manatee);
+  --background-h: white;
+  --border-h: var(--secondary);
+  --color-h: var(--black);
+  --placeholder-h: var(--manatee);
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  outline: none;
+  padding: 18px;
+  width: 100%;
+  color: var(--color);
+  font-size: 16px;
+  transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input:focus {
+  background-color: var(--background-h);
+  border-color: var(--border-h);
+  color: var(--color-h);
+}
+
+.input::placeholder {
+  color: var(--placeholder);
+}
+
+.input.wpcf7-not-valid {
+  --border: var(--error-color);
+  --color: var(--error-color);
+  --border-h: var(--error-color);
+  --color-h: var(--error-color);
+  --border-f: var(--error-color);
+  --color-f: var(--error-color);
+}
+
+.check-wrap {
+  position: relative;
+}
+
+.check-wrap .wpcf7-not-valid .wpcf7-list-item-label {
+  --color: var(--error-color);
+  --color-a: var(--error-color);
+  --color-a-h: var(--error-color);
+}
+
+.check-wrap .wpcf7-not-valid .wpcf7-list-item-label::before {
+  --border: var(--error-color);
+}
+
+.check-wrap input[type=checkbox] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  opacity: 0;
+}
+
+.check-wrap input[type=checkbox]:checked + .wpcf7-list-item-label::before {
+  background: var(--url) center/14px auto no-repeat;
+  background-color: var(--background-a);
+  border-color: var(--border-a);
+}
+
+.check-wrap .wpcf7-list-item-label {
+  --color: var(--manatee);
+  --color-a: var(--manatee);
+  display: flex;
+  align-items: start;
+  gap: 15px;
+  cursor: pointer;
+  color: var(--color);
+  font-size: 14px;
+}
+
+.check-wrap .wpcf7-list-item-label a {
+  text-decoration: underline;
+  color: var(--color-a);
+  transition: color 0.3s ease;
+}
+
+.check-wrap .wpcf7-list-item-label::before {
+  --border: rgba(0, 51, 63, 0.1);
+  --background: white;
+  --border-a: var(--secondary-h);
+  --background-a: var(--secondary);
+  --url: url("../img/check-white.svg");
+  content: "";
+  display: block;
+  width: 22px;
+  height: 22px;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.check-wrap .wpcf7-list-item {
+  margin-left: 0;
+}
+
+.check-wrap .wpcf7-not-valid-tip {
+  display: none;
+}
+
+@media (any-hover: hover) {
+  .input:hover {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .check-wrap .wpcf7-list-item-label a:hover {
+    text-decoration: none;
+  }
+}
+
+@media (hover: none) {
+  .input:active {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .check-wrap .wpcf7-list-item-label a:active {
+    text-decoration: none;
+  }
+}

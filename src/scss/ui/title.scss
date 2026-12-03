@@ -1,0 +1,71 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.m-title {
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 100%;
+  text-transform: uppercase;
+  margin: 0;
+
+  @include laptop {
+    font-size: 46px;
+  }
+  @include laptop-middle {
+    font-size: 42px;
+  }
+  @include laptop-min {
+    font-size: 38px;
+  }
+  @include tablet {
+    font-size: 32px;
+  }
+  @include tablet-min {
+    font-size: 28px;
+  }
+}
+
+.s-title {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 100%;
+  text-transform: uppercase;
+  margin: 0;
+  @include laptop {
+    font-size: 28px;
+  }
+  @include laptop-middle {
+    font-size: 26px;
+  }
+  @include tablet {
+    font-size: 24px;
+  }
+}
+
+.st-title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  margin: 0;
+  @include laptop {
+    font-size: 32px;
+  }
+  @include laptop-middle {
+    font-size: 28px;
+  }
+  @include tablet {
+    font-size: 26px;
+  }
+}
+
+.f-title {
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+  @include laptop-middle {
+    font-size: 22px;
+  }
+  @include tablet {
+    font-size: 20px;
+  }
+}

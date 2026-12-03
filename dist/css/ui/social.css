@@ -1,0 +1,27 @@
+.social {
+  display: flex;
+  flex-shrink: 0;
+  gap: 20px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  font-size: 25px;
+  transition: color 0.3s ease;
+}
+
+@media (any-hover: hover) {
+  .social-item:hover {
+    color: var(--secondary);
+  }
+}
+
+@media (hover: none) {
+  .social-item:active {
+    color: var(--secondary);
+  }
+}

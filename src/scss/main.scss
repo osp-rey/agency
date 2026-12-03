@@ -1,0 +1,44 @@
+@use "./base/fonts";
+@use "./base/normalize";
+@use "./base/vars";
+@use "./base/templates";
+@use "./base/settings";
+@use "./base/media";
+@use "./base/body-config";
+@use "./base/cf7";
+@use "./base/config-container";
+
+@use "./ui/button";
+@use "./ui/list";
+@use "./ui/title";
+@use "./ui/tab";
+@use "./ui/sect";
+@use "./ui/content-box";
+@use "./ui/form";
+@use "./ui/select";
+@use "./ui/scrollbar";
+@use "./ui/slider";
+@use "./ui/card-job";
+@use "./ui/social";
+
+@use "./components/header";
+@use "./components/burger";
+@use "./components/modal";
+
+@use "./components/s-hero";
+@use "./components/s-suitable";
+@use "./components/s-contentment";
+@use "./components/s-addition";
+@use "./components/s-benefits";
+@use "./components/s-specialty";
+@use "./components/s-jobs";
+@use "./components/s-requirements";
+@use "./components/s-conditions";
+@use "./components/s-steps";
+@use "./components/s-connect";
+@use "./components/s-faq";
+@use "./components/s-contacts";
+@use "./components/s-offer";
+@use "./components/s-notfound";
+
+@use "./components/footer";

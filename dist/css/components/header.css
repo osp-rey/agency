@@ -1,0 +1,179 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 100;
+  padding: 15px 0px;
+}
+
+.header__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.header__logo {
+  display: block;
+  width: 265px;
+}
+
+.header__logo img {
+  display: block;
+  width: 100%;
+}
+
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.header__list a {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.header__contacts {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.header__tel {
+  font-size: 20px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.header__btn {
+  width: 250px;
+}
+
+.header__mob {
+  display: flex;
+  gap: 15px;
+}
+
+.header__btn-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--secondary);
+  color: white;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.header__btn-circle._burger {
+  font-size: 14px;
+}
+
+@media (min-width: 1026px) {
+  .header__mob {
+    display: none;
+  }
+}
+
+@media (max-width: 1539px) {
+  .header__contacts {
+    gap: 30px;
+  }
+
+  .header__tel {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1365px) {
+  .header__logo {
+    width: 220px;
+  }
+
+  .header__list {
+    gap: 20px;
+    font-size: 16px;
+  }
+
+  .header__btn {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 1199px) {
+  .header__wrap {
+    gap: 20px;
+  }
+
+  .header__logo {
+    width: 200px;
+  }
+
+  .header__list {
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  .header__contacts {
+    gap: 20px;
+  }
+
+  .header__tel {
+    font-size: 16px;
+  }
+
+  .header__btn {
+    padding: 15px 25px !important;
+  }
+}
+
+@media (max-width: 1025px) {
+  .header__nav {
+    position: absolute;
+    left: -9999px;
+    z-index: -9999;
+  }
+
+  .header__contacts {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    padding: 10px 0px;
+  }
+}
+
+@media (any-hover: hover) {
+  .header__list a:hover {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .header__tel:hover {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .header__btn-circle:hover {
+    background-color: var(--secondary-h);
+  }
+}
+
+@media (hover: none) {
+  .header__list a:active {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .header__tel:active {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .header__btn-circle:active {
+    background-color: var(--secondary-h);
+  }
+}

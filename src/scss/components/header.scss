@@ -1,0 +1,142 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 100;
+  padding: 15px 0px;
+  @include tablet {
+    padding: 10px 0px;
+  }
+  
+  &__wrap {
+    @include flex-between;
+    gap: 30px;
+    @include laptop-middle {
+      gap: 20px;
+    }
+  }
+  &__logo {
+    display: block;
+    width: 265px;
+
+    @include laptop {
+      width: 220px;
+    }
+    @include laptop-middle {
+      width: 200px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+  }
+  &__nav {
+    @include laptop-min {
+      position: absolute;
+      left: -9999px;
+      z-index: -9999;
+    }
+  }
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    @include laptop {
+      gap: 20px;
+      font-size: 16px;
+    }
+    @include laptop-middle {
+      gap: 15px;
+      font-size: 14px;
+    }
+
+    a {
+      transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+      @include hover {
+        color: var(--secondary);
+        text-shadow:
+          0.3px 0 0 currentColor,
+          0 0.3px 0 currentColor,
+          -0.3px 0 0 currentColor,
+          0 -0.3px 0 currentColor;
+      }
+    }
+  }
+  &__contacts {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    @include desktop {
+      gap: 30px;
+    }
+    @include laptop-middle {
+      gap: 20px;
+    }
+    @include laptop-min {
+      display: none !important;
+    }
+  }
+  &__tel {
+    font-size: 20px;
+    transition:
+      color 0.3s ease,
+      text-shadow 0.3s ease;
+
+    @include desktop {
+      font-size: 18px;
+    }
+    @include laptop-middle {
+      font-size: 16px;
+    }
+    @include hover {
+      color: var(--secondary);
+      text-shadow:
+        0.3px 0 0 currentColor,
+        0 0.3px 0 currentColor,
+        -0.3px 0 0 currentColor,
+        0 -0.3px 0 currentColor;
+    }
+  }
+  &__btn {
+    width: 250px;
+    @include laptop {
+      width: fit-content;
+    }
+    @include laptop-middle {
+      padding: 15px 25px !important;
+    }
+  }
+  &__mob {
+    display: flex;
+    gap: 15px;
+    @media (min-width: 1026px) {
+      display: none;
+    }
+  }
+  &__btn-circle {
+    @include flex-center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--secondary);
+    color: white;
+    font-size: 18px;
+
+    transition: background-color .3s ease;
+    @include hover {
+      background-color: var(--secondary-h);
+    }
+
+    &._burger {
+      font-size: 14px;
+    }
+  }
+}

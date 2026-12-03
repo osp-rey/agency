@@ -1,0 +1,20 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.social {
+  display: flex;
+  flex-shrink: 0;
+  gap: 20px;
+}
+.social-item {
+  @include flex-center;
+  width: 30px;
+  height: 30px;
+  font-size: 25px;
+
+
+  transition: color .3s ease;
+  @include hover {
+    color: var(--secondary);
+  }
+}

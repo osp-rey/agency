@@ -1,0 +1,124 @@
+.burger-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(34, 83, 139, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  z-index: 110;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.burger-overlay._active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.burger {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 350px;
+  max-width: 100%;
+  background-color: white;
+  padding: 20px;
+  overflow-y: auto;
+  z-index: 120;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-100%);
+  transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.4s ease;
+}
+
+.burger._open {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.burger__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.burger__logo {
+  display: block;
+  width: 200px;
+}
+
+.burger__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+}
+
+.burger__close i {
+  font-size: 20px;
+}
+
+.burger__list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 16px;
+}
+
+.burger__list a {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.burger__contacts {
+  padding-top: 20px;
+  margin-top: auto;
+}
+
+.burger__tel {
+  font-size: 24px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.burger__btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+@media (min-width: 1026px) {
+  .burger-overlay {
+    display: none !important;
+  }
+
+  .burger {
+    display: none !important;
+  }
+}
+
+@media (any-hover: hover) {
+  .burger__list a:hover {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .burger__tel:hover {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+}
+
+@media (hover: none) {
+  .burger__list a:active {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+
+  .burger__tel:active {
+    color: var(--secondary);
+    text-shadow: 0.3px 0 0 currentColor, 0 0.3px 0 currentColor, -0.3px 0 0 currentColor, 0 -0.3px 0 currentColor;
+  }
+}

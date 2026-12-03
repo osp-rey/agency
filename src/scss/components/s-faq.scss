@@ -1,0 +1,73 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-faq {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+  &__col {
+    border-top: 1px solid var(--wild);
+    @include tablet {
+      &:nth-child(2) {
+        border-top: none;
+      }
+    }
+  }
+  &__spoller {
+    border-bottom: 1px solid var(--wild);
+  }
+  &__spoller-btn {
+    @include flex-between;
+    gap: 20px;
+    padding: 20px;
+    cursor: pointer;
+
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 100%;
+    user-select: none;
+
+    transition: color .3s ease;
+
+    @include laptop {
+      font-size: 22px;
+      padding: 15px;
+    }
+    @include laptop-min {
+      font-size: 20px;
+    }
+    @include tablet {
+      font-size: 18px;
+    }    
+    @include hover {
+      color: var(--secondary);
+    }
+
+    &._spoller-active {
+      i {
+        transform: rotate(-90deg);
+      }
+    }
+
+    i {
+      flex-shrink: 0;
+      font-size: 20px;
+      color: var(--secondary);
+
+      transition: transform .3s ease;
+    }
+  }
+  &__spoller-content {
+    color: rgba(26, 31, 37, 0.8);
+    padding: 0 20px 20px 20px;
+    @include laptop {
+      padding: 0 15px 15px 15px;
+    }
+  }
+}

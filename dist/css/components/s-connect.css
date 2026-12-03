@@ -1,0 +1,97 @@
+.s-connect__wrap {
+  display: flex;
+}
+
+.s-connect__body {
+  position: relative;
+  background: var(--gradient);
+  color: white;
+  overflow: hidden;
+  padding: 40px 50px;
+  flex: 1;
+  z-index: 1;
+}
+
+.s-connect__body-title {
+  max-width: 555px;
+}
+
+.s-connect__content {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 30px;
+  max-width: 700px;
+  line-height: 110%;
+}
+
+.s-connect__logo {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  top: 120px;
+  right: -150px;
+  width: 555px;
+  opacity: 0.7;
+  z-index: -1;
+}
+
+.s-connect__form-wrap {
+  flex: 0 1 660px;
+  background-color: white;
+  padding: 40px 50px;
+}
+
+.s-connect__form-title {
+  margin-bottom: 30px;
+}
+
+.s-connect__form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.s-connect__form .btn-s {
+  width: 100%;
+}
+
+@media (max-width: 1365px) {
+  .s-connect__body {
+    padding: 30px;
+  }
+
+  .s-connect__form-wrap {
+    padding: 30px;
+    flex-basis: 500px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-connect__wrap {
+    flex-direction: column-reverse;
+  }
+
+  .s-connect__body {
+    min-height: 300px;
+  }
+
+  .s-connect__logo {
+    width: 340px;
+    top: 20px;
+    right: -100px;
+  }
+
+  .s-connect__form-wrap {
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-connect__body {
+    padding: 30px 20px;
+  }
+
+  .s-connect__form-wrap {
+    padding: 30px 20px;
+  }
+}

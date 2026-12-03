@@ -1,0 +1,43 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-conditions {
+  position: relative;
+  z-index: 1;
+  &__bg-logo {
+    position: absolute;
+    pointer-events: none;
+    display: block;
+    width: 965px;
+    top: 245px;
+    right: 0;
+    z-index: -1;
+    @include laptop-min {
+      display: none;
+    }
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    @include tablet {
+      gap: 15px;
+      grid-template-columns: 1fr;
+    }
+  }
+  &__item {
+    background-color: white;
+    padding: 25px 20px;
+    min-height: 175px;
+
+    @include laptop-min {
+      min-height: 160px;
+    }
+    .item-text {
+      font-weight: 500;
+      line-height: 110%;
+      color: rgba(26, 31, 37, 0.8);
+      margin-top: 20px;
+    }
+  }
+}

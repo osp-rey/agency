@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="shortcut icon" href="./files/favicon.ico" />
+<link rel="stylesheet" href="./files/swiper/swiper.min.css" />
+<link rel="stylesheet" href="./files/fancybox/fancybox.min.css">
+<link rel="stylesheet" href="./files/icomoon/style.css">
+<link rel="stylesheet" href="./css/main.css?ver=mx7lw7qo" />
+<title>Кадровое агенство</title>
+
+</head>
+<body class="body">
+
+  <header class="header">
+  <div class="container">
+    <div class="header__wrap">
+      <a href="/" class="header__logo">
+        <img src="img/logo.svg" alt="" />
+      </a>
+      <nav class="header__nav">
+        <ul class="list header__list">
+          <li><a href="/#">Контракт</a></li>
+          <li><a href="/#">Выплаты</a></li>
+          <li><a href="/#">Вакансии</a></li>
+          <li><a href="/#">Требования</a></li>
+          <li><a href="/#">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__contacts">
+        <a href="tel:+79999999999" class="header__tel">+7 (999) 999-99-99</a>
+        <a href="#modal-feedback" class="btn-s header__btn">Оставить заявку</a>
+      </div>
+      <div class="header__mob">
+        <a href="tel:+79999999999" class="header__btn-circle _tel">
+          <i class="icon-tel"></i>
+        </a>
+        <div class="header__btn-circle _burger" id="burger-open">
+          <i class="icon-burger"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside>
+  <div class="burger-overlay" id="burger-overlay" data-burger-close></div>
+  <div class="burger" id="burger">
+    <div class="burger__head">
+      <a href="/" class="burger__logo">
+        <img src="img/logo.svg" alt="logo" />
+      </a>
+      <div class="burger__close" data-burger-close>
+        <i class="icon-close"></i>
+      </div>
+    </div>
+    <ul class="list burger__list">
+      <li><a href="/#">Контракт</a></li>
+      <li><a href="/#">Выплаты</a></li>
+      <li><a href="/#">Вакансии</a></li>
+      <li><a href="/#">Требования</a></li>
+      <li><a href="/#">Контакты</a></li>
+    </ul>
+    <div class="burger__contacts">
+      <a href="tel:+79999999999" class="burger__tel">+7 (999) 999-99-99</a>
+      <a href="#modal-feedback" class="btn-s burger__btn">Оставить заявку</a>
+    </div>
+  </div>
+</aside>
+
+  <aside>
+  <div class="modal" id="modal-feedback">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Оставить заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Оставьте заявку и мы свяжемся с Вами в ближайшее время</p>
+        </div>
+      </div>
+      <form action="#" class="modal__form">
+        <div style="display: none">
+          <input type="text" class="input-note" />
+        </div>
+        <div class="form-grid">
+          <div class="form-control">
+            <input type="text" placeholder="Ваше имя" class="input" />
+          </div>
+          <div class="form-control">
+            <input type="tel" placeholder="Телефон" class="input" />
+          </div>
+          <div class="form-control">
+            <div class="check-wrap">
+              <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                <span class="wpcf7-form-control wpcf7-acceptance">
+                  <span class="wpcf7-list-item">
+                    <label>
+                      <input type="checkbox" />
+                      <span class="wpcf7-list-item-label">
+                        <span>
+                          Я соглашаюсь с
+                          <a href="/personal-data" target="_blank">
+                            Правилами обработки персональных данных
+                          </a>
+                          и
+                          <a href="/privacy-policy" target="_blank">
+                            Политикой конфиденциальности
+                          </a>
+                        </span>
+                      </span>
+                    </label>
+                  </span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <button class="btn-s">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="modal" id="modal-specialty">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Оставить заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Оставьте заявку и мы свяжемся с Вами в ближайшее время</p>
+        </div>
+      </div>
+      <div
+        data-specialty-options="Штурмовики,Стрелки,Пулемётчики,Снайперы,Штурмовики,Стрелки,Пулемётчики,Снайперы"
+      >
+        <form action="#" class="modal__form">
+          <div class="form-grid">
+            <div class="form-control">
+              <input type="text" placeholder="Ваше имя" class="input" />
+            </div>
+            <div class="form-control">
+              <input type="tel" placeholder="Телефон" class="input" />
+            </div>
+            <div class="form-control">
+              <div class="select" data-target-options="specialty">
+                <div class="select-btn">
+                  <input
+                    type="text"
+                    placeholder="Выберите специальность"
+                    readonly
+                    class="input select-input"
+                  />
+                  <i class="icon-bottom select-arrow"></i>
+                </div>
+                <div class="select-body _scrollbar"></div>
+              </div>
+            </div>
+            <div class="form-control">
+              <input type="text" placeholder="Город проживания" class="input" />
+            </div>
+            <div class="form-control">
+              <div class="check-wrap">
+                <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                  <span class="wpcf7-form-control wpcf7-acceptance">
+                    <span class="wpcf7-list-item">
+                      <label>
+                        <input type="checkbox" />
+                        <span class="wpcf7-list-item-label">
+                          <span>
+                            Я соглашаюсь с
+                            <a href="/personal-data" target="_blank">
+                              Правилами обработки персональных данных
+                            </a>
+                            и
+                            <a href="/privacy-policy" target="_blank">
+                              Политикой конфиденциальности
+                            </a>
+                          </span>
+                        </span>
+                      </label>
+                    </span>
+                  </span>
+                </span>
+              </div>
+            </div>
+            <button class="btn-s">Отправить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-thank">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Благодари за заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Мы с Вами в ближайшее время</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+  
+  <main>
+    <section class="s-hero" id="s-hero">
+  <div class="s-hero__body">
+    <picture class="sect-bg">
+      <img src="img/hero.jpg" alt="image" />
+    </picture>
+    <div class="container">
+      <div class="s-hero__wrap">
+        <div class="s-hero__main">
+          <h1 class="m-title s-hero__title">
+            Служба по контракту
+            <br />
+            с Минобороны РФ
+          </h1>
+          <div class="content-box s-hero__content">
+            <p>
+              Предоставляем возможность службы в тылу, в следующих городах:
+              Ульяновск, Омск, Крым, Запорожье
+            </p>
+            <br />
+            <p>
+              Рассматриваются кандидаты в возрасте от 18 до 64 лет, с судимостями
+              и заболеваниями.
+            </p>
+          </div>
+          <div class="s-hero__info">
+            <div class="s-hero__info-item">
+              <div class="item-val">до 4 500 000 ₽</div>
+              <div class="item-text">Единовременная выплата</div>
+            </div>
+            <div class="s-hero__info-item">
+              <div class="item-val">до 400 000 ₽</div>
+              <div class="item-text">Ежемесячное денежное довольствие</div>
+            </div>
+          </div>
+          <div class="s-hero__buttons">
+            <a href="#modal-feedback" data-fancybox class="btn-s">
+              Оставить заявку
+            </a>
+            <a href="#" data-fancybox class="btn-s _white">Условия контракта</a>
+          </div>
+        </div>
+        <div data-da=".s-hero, 1025" class="s-hero__features">
+          <div class="s-hero__features-item">
+            <div class="item-name">Предоставляем возможность службы в тылу</div>
+            <div class="item-content">
+              Ульяновск, Омск, Крым, Запорожье (не первая линия)
+            </div>
+            <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+          </div>
+          <div class="s-hero__features-item">
+            <div class="item-name">Списание долгов</div>
+            <div class="item-content">
+              Приостановление кредитов, ипотек с последующим списанием членам
+              семьи до 10 000 000 руб.
+            </div>
+            <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+          </div>
+          <div class="s-hero__features-item">
+            <div class="item-name">Помощь с восстановлением документов</div>
+            <div class="item-content">
+              Паспорт, военный билет, ИНН, СНИЛС Восстановим документы в
+              кратчайшие сроки
+            </div>
+            <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-m s-suitable" id="s-suitable">
+  <div class="container">
+    <div class="s-suitable__wrap">
+      <div class="s-suitable__item">
+        <div class="s-suitable__item-head">
+          <h2 class="s-title">Кто проходит на службу</h2>
+          <div class="content-box s-suitable__item-content">
+            <p>Рассматриваем обращения от кандидатов:</p>
+          </div>
+        </div>
+        <div class="s-suitable__item-spec">
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+        </div>
+      </div>
+      <div class="s-suitable__item">
+        <div class="s-suitable__item-head">
+          <h2 class="s-title">стоп лист</h2>
+          <div class="content-box s-suitable__item-content">
+            <p>Отдельные категории могут не рассматриваться:</p>
+          </div>
+        </div>
+        <div class="s-suitable__item-spec">
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>
+              С отсутствием пальцев или конечностей, а также другими физическими
+              особенностями
+            </span>
+          </div>
+          <div class="item-block">
+            <img src="img/icon.svg" alt="icon" class="item-icon" />
+            <span>С диагнозами, включая ВИЧ, сифилис, гепатит или лейкоз</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="s-contentment sect-m" id="s-contentment">
+  <div class="container">
+    <div class="sect-head">
+      <div class="sect-head__wrap">
+        <h2 class="s-title s-contentment__title">
+          Выплаты при заключении контракта и денежное довольствие
+        </h2>
+        <a href="#" class="btn-s sect-head__btn">Посмотреть специальности</a>
+      </div>
+    </div>
+    <div class="s-contentment__grid">
+      <div class="s-contentment__item">
+        <img src="img/logo-secondary.svg" alt="logo" class="item-icon" />
+        <div class="item-name">Единовременная выплата</div>
+        <div class="item-val">до 4 500 000 ₽</div>
+      </div>
+      <div class="s-contentment__item">
+        <img src="img/logo-secondary.svg" alt="logo" class="item-icon" />
+        <div class="item-name">Единовременная выплата</div>
+        <div class="item-val">до 4 500 000 ₽</div>
+      </div>
+      <div class="s-contentment__item">
+        <img src="img/logo-secondary.svg" alt="logo" class="item-icon" />
+        <div class="item-name">Единовременная выплата</div>
+        <div class="item-val">до 4 500 000 ₽</div>
+      </div>
+      <div class="s-contentment__item">
+        <img src="img/logo-secondary.svg" alt="logo" class="item-icon" />
+        <div class="item-name">Единовременная выплата</div>
+        <div class="item-val">до 4 500 000 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-alabaster s-addition" id="s-addition">
+  <div class="container">
+    <div class="s-addition__wrap">
+      <img src="img/addition.jpg" alt="image" class="s-addition__img _top-head _lap-min" />
+      <div class="s-addition__info">
+        <div class="sect-head">
+          <h2 class="s-title">Дополнительные вознаграждения</h2>
+          <div class="content-box sect-head__content">
+            Повседневная практика показывает, что высококачественный прототип
+            будущего проекта прекрасно подходит для реализации новых принципов
+          </div>
+        </div>
+        <div class="s-addition__grid">
+          <div class="s-addition__item">
+            <div class="item-val">до 21 900 ₽</div>
+            <div class="item-text">Выплата на каждого ребёнка в семье</div>
+          </div>
+          <div class="s-addition__item">
+            <div class="item-val">до 400 000 ₽</div>
+            <div class="item-text">Ежемесячное денежное довольствие</div>
+          </div>
+          <div class="s-addition__item">
+            <div class="item-val">до 900 000 ₽</div>
+            <div class="item-text">Региональные дополнительные выплаты</div>
+          </div>
+          <div class="s-addition__item">
+            <div class="item-val">до 10 000 000 ₽</div>
+            <div class="item-text">Списание долгов</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-m s-benefits" id="s-benefits">
+  <div class="container">
+    <div class="s-benefits__wrap">
+      <div class="s-benefits__main">
+        <div class="sect-head">
+          <h2 class="s-title">льготы для военнослужащего и его семьи</h2>
+          <div class="content-box sect-head__content">
+            <p>
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </p>
+          </div>
+        </div>
+        <div class="s-benefits__form-wrap">
+          <div class="s-benefits__form-title">
+            ОСТАВЬТЕ ЗАЯВКУ И УЗНАЙТЕ УСЛОВИЯ СЛУЖБЫ ПО КОНТРАКТУ
+          </div>
+          <img
+            src="img/logo-opacity.png"
+            alt="logo"
+            class="s-benefits__form-logo"
+          />
+          <form action="#" class="s-benefits__form">
+            <div class="form-grid">
+              <div class="form-control">
+                <input type="tel" placeholder="Телефон" class="input" />
+              </div>
+              <button class="btn-s">Узнать условия</button>
+            </div>
+            <div class="check-wrap">
+              <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                <span class="wpcf7-form-control wpcf7-acceptance">
+                  <span class="wpcf7-list-item">
+                    <label>
+                      <input type="checkbox" />
+                      <span class="wpcf7-list-item-label">
+                        <span>
+                          Я соглашаюсь с
+                          <a href="/personal-data" target="_blank">
+                            Правилами обработки персональных данных
+                          </a>
+                          и
+                          <a href="/privacy-policy" target="_blank">
+                            Политикой конфиденциальности
+                          </a>
+                        </span>
+                      </span>
+                    </label>
+                  </span>
+                </span>
+              </span>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="s-benefits__info tabs">
+        <div class="s-benefits__info-nav sect-nav tabs-nav _wrap">
+          <div class="sect-nav-btn _active" data-tab-btn="tab-0">
+            Военнослужащему
+          </div>
+          <div class="sect-nav-btn" data-tab-btn="tab-1">Семье и детям</div>
+          <div class="sect-nav-btn" data-tab-btn="tab-0">Супругам</div>
+          <div class="sect-nav-btn" data-tab-btn="tab-1">Родителям</div>
+        </div>
+        <div class="tabs-content">
+          <div data-tab="tab-0" class="_active _show">
+            <div class="s-benefits__info-items">
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Страхование жизни и здоровья военнослужащего</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Бесплатная медицинская помощь</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Бесплатные лекарства и медицинские изделия</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Продовольственное и вещевое обеспечение</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Продовольственное и вещевое обеспечение</span>
+              </div>
+            </div>
+          </div>
+          <div data-tab="tab-1">
+            <div class="s-benefits__info-items">
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Страхование жизни и здоровья военнослужащего</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Бесплатная медицинская помощь</span>
+              </div>
+              <div class="s-benefits__info-item">
+                <img src="img/logo-primary.png" alt="icon" class="item-icon" />
+                <span>Бесплатные лекарства и медицинские изделия</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p s-widget bg-alabaster" id="s-widget">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">РАССЧИТАЙТЕ ВЫПЛАТЫ СЛУЖБЫ ПО КОНТРАКТУ</h2>
+    </div>
+  </div>
+</section>
+    <section class="sect-m s-specialty" id="s-specialty">
+  <div class="container tabs">
+    <div class="sect-head tabs-nav">
+      <h2 class="s-title">Выберите подходящую вам специальность</h2>
+      <div class="sect-nav">
+        <div class="sect-nav-btn _active" data-tab-btn="tab-0">
+          Боевые направления
+        </div>
+        <div class="sect-nav-btn" data-tab-btn="tab-1">
+          Обеспечение и техника
+        </div>
+      </div>
+    </div>
+    <div class="s-specialty__wrap">
+      <div class="tabs-content s-specialty__tabs">
+        <div data-tab="tab-0" class="_active _show">
+          <div class="s-specialty__items">
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div data-tab="tab-1">
+          <div class="s-specialty__items">
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Штурмовики"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Штурмовики</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+            <a
+              href="#modal-feedback"
+              data-fancybox
+              data-btn-note="Вакансия: Стрелки"
+              data-target-note="#modal-feedback .input-note"
+              class="s-specialty__item"
+            >
+              <img src="img/logo-primary.png" alt="logo" class="item-logo" />
+              <span class="item-name">Стрелки</span>
+              <div class="item-btn">
+                <span>Узнать подробнее</span>
+                <i class="icon-next"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="s-specialty__main _top-head">
+        <img src="img/addition.jpg" alt="image" class="s-specialty__img" />
+        <a
+          href="#modal-specialty"
+          data-fancybox
+          class="btn-s s-specialty__main-btn"
+        >
+          Выбрать специальность
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="s-jobs sect-m" id="s-jobs">
+  <div class="container">
+    <div class="sect-head">
+      <div class="sect-head__wrap">
+        <h2 class="s-title">наши вакансии</h2>
+        <div class="slider-arrows">
+          <div class="slider-arrow _prev">
+            <i class="icon-prev"></i>
+          </div>
+          <div class="slider-arrow _next">
+            <i class="icon-next"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="swiper s-jobs__slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a
+            href="#modal-feedback"
+            data-fancybox
+            data-btn-note="Вакансия"
+            data-target-note="#modal-feedback"
+            class="card-job"
+          >
+            <img src="img/addition.jpg" alt="image" class="card-job__img" />
+            <div class="card-job__body">
+              <div class="card-job__title">Водитель</div>
+              <div class="card-job__content">
+                Управление закреплённым транспортным средством и выполнение
+                задач по перевозке
+              </div>
+              <div class="card-job__salary">от 210 000 ₽/мес</div>
+              <div class="btn-s card-job__btn">Оставить заявку</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-pagination _lap-min"></div>
+  </div>
+</section>
+
+    <section class="s-requirements sect-m" id="s-requirements">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Основные требования</h2>
+    </div>
+    <div class="s-requirements__grid">
+      <div class="s-requirements__item">
+        <div class="item-name">Возраст</div>
+        <div class="item-text">От 18 до 64 лет</div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+      <div class="s-requirements__item">
+        <div class="item-name">Национальность</div>
+        <div class="item-text">Принимаются иностранные граждане</div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+      <div class="s-requirements__item">
+        <div class="item-name">Осужденные</div>
+        <div class="item-text">Рассматриваются кандидаты с судимостями</div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+      <div class="s-requirements__item">
+        <div class="item-name">Здоровье</div>
+        <div class="item-text">Годен по состоянию здоровья</div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+      <div class="s-requirements__item">
+        <div class="item-name">Военный билет</div>
+        <div class="item-text">
+          Возможно оформление при отсутствии военного билета или необходимости
+          его восстановления
+        </div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+      <div class="s-requirements__item">
+        <div class="item-name">Пол</div>
+        <div class="item-text">Рассматриваются мужчины</div>
+        <img src="img/logo-opacity.png" alt="logo" class="item-icon" />
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-alabaster s-conditions" id="s-conditions">
+  <img src="img/logo-opacity-d.png" alt="logo" class="s-conditions__bg-logo">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Условия службы по контракту</h2>
+    </div>
+    <div class="s-conditions__grid">
+      <div class="s-conditions__item">
+        <div class="item-name f-title">Срок контракта</div>
+        <div class="item-text">
+          От 1 года. Минимальный период службы по соглашению, точные условия
+          зависят от направления.
+        </div>
+      </div>
+      <div class="s-conditions__item">
+        <div class="item-name f-title">Отпуск</div>
+        <div class="item-text">
+          Каждые 6 месяцев продолжительностью 14 дней. Время на дорогу к месту
+          отдыха и обратно не учитывается и оплачивается отдельно
+        </div>
+      </div>
+      <div class="s-conditions__item">
+        <div class="item-name f-title">Билеты </div>
+        <div class="item-text">
+          Покупка билетов на поезд или самолёт. Расходы на проезд к месту службы
+          и в отпуск покрываются за счёт принимающей стороны.
+        </div>
+      </div>
+      <div class="s-conditions__item">
+        <div class="item-name f-title">Питание </div>
+        <div class="item-text">
+          Обеспечение питанием. Организация питания осуществляется на весь
+          период контракта в соответствии с установленными нормами.
+        </div>
+      </div>
+      <div class="s-conditions__item">
+        <div class="item-name f-title">Проживание</div>
+        <div class="item-text">
+          Предоставление проживания на этапе оформления. Жильё предоставляется
+          на время прохождения комиссии и сбора документов до подписания
+          контракта.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-alabaster s-steps">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">ЭТАПЫ ОФОРМЛЕНИЯ ОТ ЗАЯВКИ ДО ОТПРАВКИ</h2>
+    </div>
+    <div class="s-steps__wrap">
+      <div class="s-steps__items">
+        <div class="s-steps__item">
+          <div class="item-num">1</div>
+          <div class="item-body">
+            <div class="item-name f-title">Первичное обращение кандидата</div>
+            <div class="item-text">
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </div>
+          </div>
+        </div>
+        <div class="s-steps__item">
+          <div class="item-num">2</div>
+          <div class="item-body">
+            <div class="item-name f-title">
+              Консультация и рассмотрение индивидуальной ситуации
+            </div>
+            <div class="item-text">
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </div>
+          </div>
+        </div>
+        <div class="s-steps__item">
+          <div class="item-num">3</div>
+          <div class="item-body">
+            <div class="item-name f-title">
+              Подбор возможных условий оформления
+            </div>
+            <div class="item-text">
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </div>
+          </div>
+        </div>
+        <div class="s-steps__item">
+          <div class="item-num">4</div>
+          <div class="item-body">
+            <div class="item-name f-title">
+              Помощь с документами и военным билетом при необходимости
+            </div>
+            <div class="item-text">
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </div>
+          </div>
+        </div>
+        <div class="s-steps__item">
+          <div class="item-num">5</div>
+          <div class="item-body">
+            <div class="item-name f-title">
+              Прохождение установленных проверок и процедур
+            </div>
+            <div class="item-text">
+              Повседневная практика показывает, что высококачественный прототип
+              будущего проекта прекрасно подходит для реализации новых принципов
+              формирования материально-технической и кадровой базы!
+            </div>
+          </div>
+        </div>
+        <div class="s-steps__item">
+          <div class="item-num">6</div>
+          <div class="item-body">
+            <div class="item-name f-title">Заключение контракта и отправка</div>
+            <div class="item-text">Заключение контракта и отправка</div>
+          </div>
+        </div>
+      </div>
+      <div class="s-steps__gallery _top-head">
+        <img src="img/addition.jpg" alt="image" class="s-steps__img">
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-alabaster s-connect" id="s-connect">
+  <div class="container">
+    <div class="s-connect__wrap">
+      <div class="s-connect__body">
+        <h2 class="st-title s-connect__body-title">
+          Оставьте Ваши контактные данные, обсудим вопросы по контракту
+        </h2>
+        <div class="content-box s-connect__content">
+          <p>
+            Повседневная практика показывает, что высококачественный прототип
+            будущего проекта прекрасно подходит для реализации новых принципов
+            формирования материально-технической и кадровой базы!
+          </p>
+        </div>
+        <img src="img/logo-opacity.png" alt="logo" class="s-connect__logo" />
+      </div>
+      <div class="s-connect__form-wrap">
+        <h2 class="st-title s-connect__form-title">
+          Стань частью крепкого мужского братства
+        </h2>
+        <form action="#" class="s-connect__form">
+          <div class="form-grid">
+            <div class="form-control">
+              <input type="text" placeholder="Ваше имя" class="input" />
+            </div>
+            <div class="form-control">
+              <input type="tel" placeholder="Телефон" class="input" />
+            </div>
+            <button class="btn-s">Отправить</button>
+            <div class="form-control">
+              <div class="check-wrap">
+                <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                  <span class="wpcf7-form-control wpcf7-acceptance">
+                    <span class="wpcf7-list-item">
+                      <label>
+                        <input type="checkbox" />
+                        <span class="wpcf7-list-item-label">
+                          <span>
+                            Я соглашаюсь с
+                            <a href="/personal-data" target="_blank">
+                              Правилами обработки персональных данных
+                            </a>
+                            и
+                            <a href="/privacy-policy" target="_blank">
+                              Политикой конфиденциальности
+                            </a>
+                          </span>
+                        </span>
+                      </label>
+                    </span>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-m s-faq" id="s-faq">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">ВОПРОСЫ И ОТВЕТЫ</h2>
+    </div>
+    <div data-spollers class="s-faq__grid">
+      <div class="s-faq__col">
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="s-faq__col">
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s-faq__spoller">
+          <div data-spoller class="s-faq__spoller-btn">
+            <span>Кто может заключить контракт на СВО в 2026 году?</span>
+            <i class="icon-next"></i>
+          </div>
+          <div>
+            <div class="content-box s-faq__spoller-content">
+              <p>
+                Повседневная практика показывает, что высококачественный
+                прототип будущего проекта прекрасно подходит для реализации
+                новых принципов формирования материально-технической и кадровой
+                базы!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="s-contacts sect-m" id="s-contacts">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Адрес нашего офиса</h2>
+    </div>
+    <div class="s-contacts__wrap">
+      <div class="s-contacts__item">
+        <div class="item-name">Номер телефона</div>
+        <a href="tel:+79172528303" class="item-tel">+7 (917) 252-83-03</a>
+      </div>
+      <div class="s-contacts__item">
+        <div class="item-name">Наши мессенджеры</div>
+        <div class="social">
+          <a href="#" target="_blank" rel="nofollow" class="social-item _tg">
+            <i class="icon-tg"></i>
+          </a>
+          <a href="#" target="_blank" rel="nofollow" class="social-item _tg">
+            <i class="icon-max"></i>
+          </a>
+        </div>
+      </div>
+      <div class="s-contacts__item">
+        <div class="item-name">Мы находимся по адресу</div>
+        <div class="item-text">г. Казань, ул. Четаева, 5а</div>
+      </div>
+      <div class="s-contacts__item">
+        <div class="item-name">График работы</div>
+        <div class="item-text">с 8.30 до 17.00, сб-вс выходной</div>
+      </div>
+    </div>
+    <div
+      class="map s-contacts__map"
+      data-center="[55.825568068917605,49.14010099999999]"
+      data-zoom="17"
+    ></div>
+  </div>
+</section>
+
+    <section class="sect-p s-offer" id="s-offer">
+  <picture class="sect-bg">
+    <img src="img/offer-bg.jpg" alt="background" />
+  </picture>
+  <div class="container">
+    <div class="s-offer__wrap">
+      <div class="s-offer__info">
+        <h2 class="s-title s-offer__title">Остались вопросы?</h2>
+        <div class="content-box s-offer__content">
+          <p>
+            С радостью на них ответим, оставьте заявку и мы позвоним по номеру,
+            указанному вами
+          </p>
+        </div>
+        <a href="tel:+79172528303" class="s-offer__tel">+7 (917) 252-83-03</a>
+        <img src="img/logo-opacity.png" alt="logo" class="s-offer__logo" />
+      </div>
+      <div class="s-offer__form-wrap">
+        <h2 class="st-title s-offer__form-title">
+          Оставьте заявку,
+          <br />
+          ответим на Ваши вопросы
+        </h2>
+        <form action="#" class="s-offer__form">
+          <div class="form-grid">
+            <div class="form-control">
+              <input type="text" placeholder="Ваше имя" class="input" />
+            </div>
+            <div class="form-control">
+              <input type="tel" placeholder="Телефон" class="input" />
+            </div>
+          </div>
+          <button class="btn-s">Отправить</button>
+          <div class="form-control">
+            <div class="check-wrap">
+              <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                <span class="wpcf7-form-control wpcf7-acceptance">
+                  <span class="wpcf7-list-item">
+                    <label>
+                      <input type="checkbox" />
+                      <span class="wpcf7-list-item-label">
+                        <span>
+                          Я соглашаюсь с
+                          <a href="/personal-data" target="_blank">
+                            Правилами обработки персональных данных
+                          </a>
+                          и
+                          <a href="/privacy-policy" target="_blank">
+                            Политикой конфиденциальности
+                          </a>
+                        </span>
+                      </span>
+                    </label>
+                  </span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__main">
+      <a href="/" class="footer__logo">
+        <img src="img/logo.svg" alt="logo" />
+      </a>
+      <ul class="list footer__list">
+        <li><a href="/#">Контракт</a></li>
+        <li><a href="/#">Выплаты</a></li>
+        <li><a href="/#">Вакансии</a></li>
+        <li><a href="/#">Требования</a></li>
+        <li><a href="/#">Контакты</a></li>
+      </ul>
+      <a href="tel:+79172528303" class="footer__tel">+7 (917) 252-83-03</a>
+    </div>
+    <div class="footer__bottom">
+      <ul class="list footer__bottom-list _start">
+        <li>
+          Все права защищены. Копирование материалов строго по согласию
+          администрации сайта.
+        </li>
+        <li>© ООО "Название", ИНН: 0000000000</li>
+      </ul>
+      <ul class="list footer__bottom-list _end">
+        <li><a href="/privacy-policy">Политика конфиденциальности</a></li>
+        <li>
+          <a href="/personal-data">Политика обработки персональных данных</a>
+        </li>
+        <li>
+          <a href="/information-advertising">
+            Получение информационно-рекламной рассылки
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="./files/swiper/swiper.min.js"></script>
+<script src="./files/fancybox/fancybox.min.js"></script>
+<script src="./files/inputmask/inputmask.min.js"></script>
+
+  
+  <script src="./js/app.js?ver=mx7lw7qo"></script>
+</body>
+</html>

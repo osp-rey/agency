@@ -1,0 +1,35 @@
+.body-hidden {
+  overflow: hidden;
+  touch-action: none;
+}
+
+.body {
+  font-family: "Involve", sans-serif;
+  color: var(--color-text);
+  background-color: var(--background);
+  font-size: 18px;
+}
+
+.body.error404 {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.body.error404 main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+@media (max-width: 1025px) {
+  .body {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .body {
+    font-size: 15px;
+  }
+}

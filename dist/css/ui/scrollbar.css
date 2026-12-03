@@ -1,0 +1,11 @@
+._scrollbar::-webkit-scrollbar {
+  width: 2px;
+}
+
+._scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+._scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--secondary);
+}

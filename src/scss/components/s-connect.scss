@@ -1,0 +1,82 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-connect {
+  &__wrap {
+    display: flex;
+    @include laptop-min {
+      flex-direction: column-reverse;
+    }
+  }
+  &__body {
+    position: relative;
+    background: var(--gradient);
+    color: white;
+    overflow: hidden;
+    padding: 40px 50px;
+    flex: 1;
+    z-index: 1;
+    @include laptop {
+      padding: 30px;
+    }
+    @include laptop-min {
+      min-height: 300px;
+    }
+    @include tablet {
+      padding: 30px 20px;
+    }
+  }
+  &__body-title {
+    max-width: 555px;
+  }
+  &__content {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: 30px;
+    max-width: 700px;
+    line-height: 110%;
+  }
+  &__logo {
+    position: absolute;
+    display: block;
+    pointer-events: none;
+    top: 120px;
+    right: -150px;
+    width: 555px;
+    opacity: 0.7;
+    z-index: -1;
+    @include laptop-min {
+      width: 340px;
+      top: 20px;
+      right: -100px;
+    }
+  }
+  &__form-wrap {
+    flex: 0 1 660px;
+    background-color: white;
+    padding: 40px 50px;
+    @include laptop {
+      padding: 30px;
+      flex-basis: 500px;
+    }
+    @include laptop-min {
+      flex-basis: auto;
+    }
+    @include tablet {
+      padding: 30px 20px;
+    }
+  }
+  &__form-title {
+    margin-bottom: 30px;
+  }
+  &__form {
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+    .btn-s {
+      width: 100%;
+    }
+  }
+}

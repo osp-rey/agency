@@ -1,0 +1,99 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.slider-arrows {
+  display: flex;
+  gap: 15px;
+  @include laptop-min {
+    display: none;
+  }
+}
+.slider-arrow {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --border-h: var(--primary-h);
+  --background-h: var(--primary-h);
+  --color-h: white;
+
+  @include flex-center;
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  cursor: pointer;
+
+  color: var(--color);
+  font-size: 20px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    opacity 0.3s ease;
+
+  @include laptop-min {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+  }
+  @include hover {
+    color: var(--color-h);
+    border-color: var(--border-h);
+    background-color: var(--background-h);
+  }
+
+  &.swiper-button-disabled {
+    opacity: 0.4;
+    pointer-events: none;
+  }
+  &.swiper-button-lock {
+    display: none !important;
+  }
+}
+
+.slider-pagination {
+  @include flex-center;
+  gap: 10px;
+  position: static;
+  margin: 30px 0px 0px 0px;
+
+  &._tablet {
+    @media (min-width: 768px) {
+      display: none !important;
+    }
+  }
+  &._lap-min {
+    @media (min-width: 1026px) {
+      display: none !important;
+    }
+  }
+
+  &.swiper-pagination-lock {
+    display: none !important;
+  }
+
+  .swiper-pagination-bullet {
+    --border: var(--primary);
+    --background: var(--primary);
+
+    position: static;
+    margin: 0 !important;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    opacity: 1;
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    opacity: 0.5;
+
+    transition: opacity 0.3s ease;
+    @include hover {
+      opacity: 1;
+    }
+
+    &.swiper-pagination-bullet-active {
+      opacity: 1;
+    }
+  }
+}

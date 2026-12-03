@@ -1,0 +1,119 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.footer {
+  padding: 50px 0px;
+  @include tablet {
+    padding: 40px 0px;
+  }
+  &__main {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    @include laptop-middle {
+      gap: 20px;
+    }
+    @include tablet-min {
+      text-align: center;
+      flex-direction: column;
+    }
+  }
+  &__logo {
+    display: block;
+    width: 265px;
+    @include laptop-middle {
+      width: 220px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+  }
+  &__list {
+    display: flex;
+    gap: 30px;
+    font-weight: 500;
+
+    @include laptop-middle {
+      gap: 20px;
+      font-size: 16px;
+    }
+    @include tablet-min {
+      align-items: center;
+      flex-direction: column;
+    }
+
+    a {
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--secondary);
+      }
+    }
+  }
+  &__tel {
+    font-weight: 600;
+    font-size: 20px;
+
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+  }
+  &__bottom {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(26, 31, 37, 0.2);
+    margin-top: 30px;
+
+    @include laptop-min {
+      padding-top: 20px;
+      margin-top: 20px;
+    }
+    @include tablet-min {
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+    }
+  }
+  &__bottom-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    font-size: 16px;
+    line-height: 100%;
+    color: rgba(26, 31, 37, 0.6);
+
+    @include tablet-min {
+      align-items: center !important;
+      font-size: 15px;
+    }
+
+    &._start {
+      max-width: 455px;
+      @include laptop-min {
+        max-width: none;
+        width: 100%;
+      }
+    }
+    &._end {
+      align-items: flex-end;
+      @include laptop-min {
+        @include laptop-min {
+          align-items: start;
+        }
+      }
+    }
+
+    a {
+      transition: color .3s ease;
+      @include hover {
+        color: var(--black);
+      }
+    }
+  }
+}

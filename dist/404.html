@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="shortcut icon" href="./files/favicon.ico" />
+<link rel="stylesheet" href="./files/swiper/swiper.min.css" />
+<link rel="stylesheet" href="./files/fancybox/fancybox.min.css">
+<link rel="stylesheet" href="./files/icomoon/style.css">
+<link rel="stylesheet" href="./css/main.css?ver=mx7lw7qo" />
+<title>Кадровое агенство</title>
+
+</head>
+<body class="body error404">
+
+  <header class="header">
+  <div class="container">
+    <div class="header__wrap">
+      <a href="/" class="header__logo">
+        <img src="img/logo.svg" alt="" />
+      </a>
+      <nav class="header__nav">
+        <ul class="list header__list">
+          <li><a href="/#">Контракт</a></li>
+          <li><a href="/#">Выплаты</a></li>
+          <li><a href="/#">Вакансии</a></li>
+          <li><a href="/#">Требования</a></li>
+          <li><a href="/#">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__contacts">
+        <a href="tel:+79999999999" class="header__tel">+7 (999) 999-99-99</a>
+        <a href="#modal-feedback" class="btn-s header__btn">Оставить заявку</a>
+      </div>
+      <div class="header__mob">
+        <a href="tel:+79999999999" class="header__btn-circle _tel">
+          <i class="icon-tel"></i>
+        </a>
+        <div class="header__btn-circle _burger" id="burger-open">
+          <i class="icon-burger"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside>
+  <div class="burger-overlay" id="burger-overlay" data-burger-close></div>
+  <div class="burger" id="burger">
+    <div class="burger__head">
+      <a href="/" class="burger__logo">
+        <img src="img/logo.svg" alt="logo" />
+      </a>
+      <div class="burger__close" data-burger-close>
+        <i class="icon-close"></i>
+      </div>
+    </div>
+    <ul class="list burger__list">
+      <li><a href="/#">Контракт</a></li>
+      <li><a href="/#">Выплаты</a></li>
+      <li><a href="/#">Вакансии</a></li>
+      <li><a href="/#">Требования</a></li>
+      <li><a href="/#">Контакты</a></li>
+    </ul>
+    <div class="burger__contacts">
+      <a href="tel:+79999999999" class="burger__tel">+7 (999) 999-99-99</a>
+      <a href="#modal-feedback" class="btn-s burger__btn">Оставить заявку</a>
+    </div>
+  </div>
+</aside>
+
+  <aside>
+  <div class="modal" id="modal-feedback">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Оставить заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Оставьте заявку и мы свяжемся с Вами в ближайшее время</p>
+        </div>
+      </div>
+      <form action="#" class="modal__form">
+        <div style="display: none">
+          <input type="text" class="input-note" />
+        </div>
+        <div class="form-grid">
+          <div class="form-control">
+            <input type="text" placeholder="Ваше имя" class="input" />
+          </div>
+          <div class="form-control">
+            <input type="tel" placeholder="Телефон" class="input" />
+          </div>
+          <div class="form-control">
+            <div class="check-wrap">
+              <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                <span class="wpcf7-form-control wpcf7-acceptance">
+                  <span class="wpcf7-list-item">
+                    <label>
+                      <input type="checkbox" />
+                      <span class="wpcf7-list-item-label">
+                        <span>
+                          Я соглашаюсь с
+                          <a href="/personal-data" target="_blank">
+                            Правилами обработки персональных данных
+                          </a>
+                          и
+                          <a href="/privacy-policy" target="_blank">
+                            Политикой конфиденциальности
+                          </a>
+                        </span>
+                      </span>
+                    </label>
+                  </span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <button class="btn-s">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="modal" id="modal-specialty">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Оставить заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Оставьте заявку и мы свяжемся с Вами в ближайшее время</p>
+        </div>
+      </div>
+      <div
+        data-specialty-options="Штурмовики,Стрелки,Пулемётчики,Снайперы,Штурмовики,Стрелки,Пулемётчики,Снайперы"
+      >
+        <form action="#" class="modal__form">
+          <div class="form-grid">
+            <div class="form-control">
+              <input type="text" placeholder="Ваше имя" class="input" />
+            </div>
+            <div class="form-control">
+              <input type="tel" placeholder="Телефон" class="input" />
+            </div>
+            <div class="form-control">
+              <div class="select" data-target-options="specialty">
+                <div class="select-btn">
+                  <input
+                    type="text"
+                    placeholder="Выберите специальность"
+                    readonly
+                    class="input select-input"
+                  />
+                  <i class="icon-bottom select-arrow"></i>
+                </div>
+                <div class="select-body _scrollbar"></div>
+              </div>
+            </div>
+            <div class="form-control">
+              <input type="text" placeholder="Город проживания" class="input" />
+            </div>
+            <div class="form-control">
+              <div class="check-wrap">
+                <span class="wpcf7-form-control-wrap" data-name="f_agreement">
+                  <span class="wpcf7-form-control wpcf7-acceptance">
+                    <span class="wpcf7-list-item">
+                      <label>
+                        <input type="checkbox" />
+                        <span class="wpcf7-list-item-label">
+                          <span>
+                            Я соглашаюсь с
+                            <a href="/personal-data" target="_blank">
+                              Правилами обработки персональных данных
+                            </a>
+                            и
+                            <a href="/privacy-policy" target="_blank">
+                              Политикой конфиденциальности
+                            </a>
+                          </span>
+                        </span>
+                      </label>
+                    </span>
+                  </span>
+                </span>
+              </div>
+            </div>
+            <button class="btn-s">Отправить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-thank">
+    <div class="modal__body">
+      <div class="modal__head">
+        <div class="modal__title s-title" data-text="Оставить заявку">
+          Благодари за заявку
+        </div>
+        <div class="content-box modal__content">
+          <p>Мы с Вами в ближайшее время</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+  
+  <main>
+    <section class="s-notfound sect-m">
+  <div class="container">
+    <div class="s-notfound__num">404</div>
+    <div class="s-notfound__descr content">
+      Страницы по Вашему запросу не существует.
+    </div>
+    <a href="/" class="btn-s s-notfound__btn">На главную</a>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__main">
+      <a href="/" class="footer__logo">
+        <img src="img/logo.svg" alt="logo" />
+      </a>
+      <ul class="list footer__list">
+        <li><a href="/#">Контракт</a></li>
+        <li><a href="/#">Выплаты</a></li>
+        <li><a href="/#">Вакансии</a></li>
+        <li><a href="/#">Требования</a></li>
+        <li><a href="/#">Контакты</a></li>
+      </ul>
+      <a href="tel:+79172528303" class="footer__tel">+7 (917) 252-83-03</a>
+    </div>
+    <div class="footer__bottom">
+      <ul class="list footer__bottom-list _start">
+        <li>
+          Все права защищены. Копирование материалов строго по согласию
+          администрации сайта.
+        </li>
+        <li>© ООО "Название", ИНН: 0000000000</li>
+      </ul>
+      <ul class="list footer__bottom-list _end">
+        <li><a href="/privacy-policy">Политика конфиденциальности</a></li>
+        <li>
+          <a href="/personal-data">Политика обработки персональных данных</a>
+        </li>
+        <li>
+          <a href="/information-advertising">
+            Получение информационно-рекламной рассылки
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="./files/swiper/swiper.min.js"></script>
+<script src="./files/fancybox/fancybox.min.js"></script>
+<script src="./files/inputmask/inputmask.min.js"></script>
+
+  
+  <script src="./js/app.js?ver=mx7lw7qo"></script>
+</body>
+</html>

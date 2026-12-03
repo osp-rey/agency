@@ -1,0 +1,153 @@
+.s-benefits {
+  overflow: hidden;
+}
+
+.s-benefits__wrap {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.s-benefits__main {
+  flex: 0 1 675px;
+}
+
+.s-benefits__form-wrap {
+  position: relative;
+  background: var(--gradient);
+  color: white;
+  padding: 50px 30px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.s-benefits__form-logo {
+  position: absolute;
+  width: 420px;
+  top: 10px;
+  right: -95px;
+  opacity: 0.8;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.s-benefits__form-title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  text-transform: uppercase;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+.s-benefits__form .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.s-benefits__form .btn-s {
+  width: 100%;
+}
+
+.s-benefits__form .check-wrap {
+  margin-top: 25px;
+}
+
+.s-benefits__info {
+  flex: 0 1 885px;
+}
+
+.s-benefits__info-nav {
+  margin-bottom: 50px;
+}
+
+.s-benefits__info-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.s-benefits__info-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  font-weight: 500;
+  color: rgba(26, 31, 37, 0.8);
+  border-bottom: 2px solid var(--wild);
+}
+
+.s-benefits__info-item .item-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 45px;
+}
+
+@media (max-width: 1365px) {
+  .s-benefits__wrap {
+    gap: 30px;
+  }
+
+  .s-benefits__info-items {
+    gap: 0px;
+  }
+
+  .s-benefits__info-item {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .s-benefits__wrap {
+    flex-wrap: wrap;
+  }
+
+  .s-benefits__main {
+    flex: auto;
+  }
+
+  .s-benefits__info {
+    flex: auto;
+    width: 100%;
+  }
+
+  .s-benefits__info-nav {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-benefits__form-wrap {
+    padding: 30px 25px;
+  }
+
+  .s-benefits__form-logo {
+    width: 350px;
+    top: 50px;
+    right: -130px;
+  }
+
+  .s-benefits__form .form-grid {
+    gap: 15px;
+  }
+
+  .s-benefits__form .check-wrap {
+    margin-top: 15px;
+  }
+
+  .s-benefits__info-item {
+    padding: 10px;
+  }
+
+  .s-benefits__info-item .item-icon {
+    width: 35px;
+  }
+}
+
+@media (max-width: 575px) {
+  .s-benefits__form .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

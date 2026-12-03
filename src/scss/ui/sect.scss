@@ -1,0 +1,120 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.sect-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -2;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+  }
+}
+
+.sect-m {
+  margin: 70px 0px;
+  @include laptop-min {
+    margin: 50px 0px;
+  }
+}
+.sect-p {
+  padding: 70px 0px;
+  @include laptop-min {
+    padding: 50px 0px;
+  }
+
+  & + .sect-p.bg-alabaster {
+    padding-top: 0 !important;
+  }
+}
+
+.sect-head {
+  margin-bottom: 50px;
+  @include laptop-middle {
+    margin-bottom: 40px;
+  }
+  @include laptop-min {
+    margin-bottom: 30px;
+  }
+
+  &__wrap {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    row-gap: 25px;
+  }
+  &__content {
+    color: rgba(26, 31, 37, 0.8);
+    margin-top: 30px;
+    line-height: 110% !important;
+  }
+  .sect-nav {
+    margin-top: 30px;
+  }
+}
+
+.bg-alabaster {
+  background-color: var(--alabaster);
+}
+
+.sect-nav {
+  display: flex;
+  margin-bottom: 30px;
+  row-gap: 15px;
+  gap: 20px;
+  &._wrap {
+    flex-wrap: wrap;
+  }
+  @include laptop-middle {
+    overflow-x: auto;
+    padding: 0 15px;
+    margin: 0 -15px 30px -15px;
+    white-space: nowrap;
+
+    &::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+    }
+
+    &._wrap {
+      flex-wrap: nowrap;
+    }
+  }
+  @include tablet {
+    padding: 0 10px;
+    margin: 0 -10px;
+  }
+
+}
+.sect-nav-btn {
+  font-weight: 500;
+  line-height: 100%;
+  color: rgba(26, 31, 37, 0.6);
+  user-select: none;
+  cursor: pointer;
+  padding-bottom: 8px;
+  border-bottom: 2px solid currentColor;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+
+  @include hover {
+    color: var(--black);
+    border-color: var(--secondary);
+  }
+
+  &._active {
+    pointer-events: none;
+    color: var(--black);
+    border-color: var(--secondary);
+  }
+}

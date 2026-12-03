@@ -1,0 +1,22 @@
+.s-jobs {
+  overflow: hidden;
+}
+
+.s-jobs__slider {
+  overflow: visible !important;
+}
+
+.s-jobs__slider .swiper-slide {
+  box-sizing: border-box;
+  height: auto !important;
+}
+
+.s-jobs__slider .swiper-slide .card-job {
+  height: 100%;
+}
+
+@media (max-width: 1365px) {
+  .s-jobs__slider .swiper-slide {
+    width: 310px !important;
+  }
+}

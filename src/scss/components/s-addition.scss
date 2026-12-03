@@ -1,0 +1,72 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-addition {
+  &__wrap {
+    display: flex;
+    align-items: start;
+    gap: 50px;
+    @include laptop {
+      gap: 30px;
+    }
+    @include laptop-min {
+      flex-direction: column-reverse;
+    }
+  }
+  &__img {
+    position: sticky;
+    top: 20px;
+    display: block;
+    width: 675px;
+    @include laptop {
+      width: 550px;
+    }
+    @include laptop-min {
+      position: static;
+      width: 100%;
+    }
+  }
+  &__info {
+    flex: 1;
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    @include laptop-middle {
+      gap: 15px;
+      grid-template-columns: 1fr;
+    }
+    @include laptop-min {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include tablet {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__item {
+    background-color: white;
+    padding: 25px 20px;
+    @include laptop-middle {
+      padding: 20px 15px;
+    }
+
+    .item-val {
+      font-weight: 600;
+      font-size: 25px;
+      line-height: 100%;
+      text-transform: uppercase;
+      @include laptop-middle {
+        font-size: 22px;
+      }
+      @include tablet {
+        font-size: 20px;
+      }
+    }
+    .item-text {
+      line-height: 100%;
+      color: rgba(26, 31, 37, 0.8);
+      margin-top: 20px;
+    }
+  }
+}

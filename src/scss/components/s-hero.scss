@@ -1,0 +1,188 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-hero {
+  @include laptop-min {
+    margin-bottom: 30px;
+  }
+  &__body {
+    position: relative;
+    padding: 90px 0px;
+    color: white;
+    z-index: 1;
+    @include laptop-middle {
+      padding: 70px 0px;
+    }
+    @include laptop-min {
+      padding: 50px 0px;
+    }
+
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(20, 20, 20, 0.7) 0%,
+        rgba(20, 20, 20, 0) 100%
+      );
+      z-index: -1;
+      @include laptop-min {
+        background: linear-gradient(
+          90deg,
+          rgba(20, 20, 20, 0.7) 0%,
+          rgba(20, 20, 20, 0.4) 100%
+        );
+      }
+    }
+  }
+  &__wrap {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  &__main {
+    flex: 0 1 755px;
+    @include laptop-min {
+      flex: auto;
+      width: 100%;
+    }
+  }
+  &__title {
+  }
+  &__content {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    margin-top: 40px;
+    @include laptop {
+      font-size: 22px;
+    }
+    @include laptop-middle {
+      font-size: 20px;
+    }
+    @include laptop-min {
+      font-size: 18px;
+      margin-top: 25px;
+    }
+  }
+  &__info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    row-gap: 25px;
+    margin-top: 40px;
+    @include laptop-min {
+      margin-top: 25px;
+    }
+  }
+  &__info-item {
+    padding: 20px;
+    border-left: 2px solid currentColor;
+    @include laptop-middle {
+      padding: 15px;
+    }
+    .item-val {
+      font-weight: 600;
+      font-size: 30px;
+      line-height: 100%;
+      text-transform: uppercase;
+      @include laptop-middle {
+        font-size: 26px;
+      }
+      @include tablet {
+        font-size: 24px;
+      }
+    }
+    .item-text {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 100%;
+      margin-top: 10px;
+      opacity: 0.8;
+      @include tablet {
+        font-size: 14px;
+      }
+    }
+  }
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+    @include laptop-min {
+      margin-top: 30px;
+    }
+
+    .btn-s {
+      flex: 0 1 285px;
+      @include tablet-min {
+        flex: auto;
+        width: 100%;
+      }
+    }
+  }
+  &__features {
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 525px;
+    gap: 10px;
+    @include laptop-middle {
+      flex-basis: 420px;
+    }
+    @include laptop-min {
+      padding: 0 15px;
+      margin-top: 30px;
+    }
+    @include tablet {
+      padding: 0 10px;
+    }
+  }
+  &__features-item {
+    position: relative;
+    padding: 25px 20px;
+    overflow: hidden;
+    width: 100%;
+    background: var(--gradient);
+    min-height: 160px;
+    color: white;
+    z-index: 1;
+    @include laptop-middle {
+      padding: 20px 25px;
+    }
+
+    .item-name {
+      font-weight: 600;
+      font-size: 25px;
+      line-height: 100%;
+      max-width: 375px;
+      @include laptop {
+        font-size: 22px;
+      }
+      @include laptop-middle {
+        font-size: 20px;
+      }
+    }
+    .item-content {
+      opacity: 0.8;
+      margin-top: 20px;
+      @include laptop {
+        font-size: 16px;
+      }
+    }
+    .item-icon {
+      position: absolute;
+      top: 35px;
+      right: 25px;
+      width: 190px;
+      pointer-events: none;
+      z-index: -1;
+      @include laptop-middle {
+        right: 10px;
+        top: 60px;
+        width: 150px;
+      }
+    }
+  }
+}

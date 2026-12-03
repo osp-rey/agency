@@ -1,0 +1,92 @@
+.select {
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.select._open .select-arrow {
+  transform: rotate(180deg);
+}
+
+.select._open .select-body {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.select-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.select-input {
+  cursor: pointer;
+  padding-right: 45px;
+  pointer-events: none;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 20px;
+  font-size: 10px;
+  color: var(--secondary);
+  transition: transform 0.3s ease;
+}
+
+.select-body {
+  --border: var(--catskill-w);
+  --background: white;
+  position: absolute;
+  margin-top: 5px;
+  max-height: 250px;
+  left: 0;
+  right: 0;
+  overflow-y: auto;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  z-index: 10;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: transform 0.4s ease, opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.select-item {
+  --border: var(--catskill-w);
+  --background: white;
+  --background-h: var(--wild);
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.select-item:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+.select-item._active {
+  background-color: var(--background-h);
+  pointer-events: none;
+}
+
+@media (max-width: 1025px) {
+  .select-item {
+    font-size: 15px;
+  }
+}
+
+@media (any-hover: hover) {
+  .select-item:hover {
+    background-color: var(--background-h);
+  }
+}
+
+@media (hover: none) {
+  .select-item:active {
+    background-color: var(--background-h);
+  }
+}

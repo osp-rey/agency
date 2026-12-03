@@ -1,0 +1,51 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.btn-s {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --border-h: var(--primary-h);
+  --background-h: var(--primary-h);
+  --color-h: white;
+
+  @include flex-center;
+  width: fit-content;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  padding: 18px 40px;
+  flex-shrink: 0;
+
+  cursor: pointer;
+  color: var(--color);
+  user-select: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+
+  @include laptop-min {
+    font-size: 15px;
+    padding: 16px 25px;
+  }
+  @include hover {
+    color: var(--color-h);
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+  }
+
+  &._white {
+    --border: white;
+    --background: white;
+    --color: var(--black);
+    --border-h: var(--alto);
+    --background-h: var(--alto);
+    --color-h: var(--black);
+  }
+}

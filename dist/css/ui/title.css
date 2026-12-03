@@ -1,0 +1,90 @@
+.m-title {
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 100%;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.s-title {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 100%;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.st-title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  margin: 0;
+}
+
+.f-title {
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+}
+
+@media (max-width: 1365px) {
+  .m-title {
+    font-size: 46px;
+  }
+
+  .s-title {
+    font-size: 28px;
+  }
+
+  .st-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .m-title {
+    font-size: 42px;
+  }
+
+  .s-title {
+    font-size: 26px;
+  }
+
+  .st-title {
+    font-size: 28px;
+  }
+
+  .f-title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .m-title {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 767px) {
+  .m-title {
+    font-size: 32px;
+  }
+
+  .s-title {
+    font-size: 24px;
+  }
+
+  .st-title {
+    font-size: 26px;
+  }
+
+  .f-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .m-title {
+    font-size: 28px;
+  }
+}

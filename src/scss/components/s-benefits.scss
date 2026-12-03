@@ -1,0 +1,131 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-benefits {
+  overflow: hidden;
+  &__wrap {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 50px;
+
+    @include laptop {
+      gap: 30px;
+    }
+    @include laptop-middle {
+      flex-wrap: wrap;
+    }
+  }
+  &__main {
+    flex: 0 1 675px;
+    @include laptop-middle {
+      flex: auto;
+    }
+  }
+  &__form-wrap {
+    position: relative;
+    background: var(--gradient);
+    color: white;
+    padding: 50px 30px;
+    overflow: hidden;
+    z-index: 1;
+
+    @include tablet {
+      padding: 30px 25px;
+    }
+  }
+  &__form-logo {
+    position: absolute;
+    width: 420px;
+    top: 10px;
+    right: -95px;
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+  
+    @include tablet {
+      width: 350px;
+      top: 50px;
+      right: -130px;
+    }
+  }
+  &__form-title {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    text-transform: uppercase;
+    max-width: 400px;
+    margin-bottom: 30px;
+  }
+  &__form {
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      @include tablet {
+        gap: 15px;
+      }
+      @include tablet-min {
+        grid-template-columns: 1fr;
+      }
+    }
+    .btn-s {
+      width: 100%;
+    }
+    .check-wrap {
+      margin-top: 25px;
+      @include tablet {
+        margin-top: 15px;
+      }
+    }
+  }
+  &__info {
+    flex: 0 1 885px;
+    @include laptop-middle {
+      flex: auto;
+      width: 100%;
+    }
+  }
+  &__info-nav {
+    margin-bottom: 50px;
+    @include laptop-middle {
+      margin-bottom: 30px;
+    }
+  }
+  &__info-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    @include laptop {
+      gap: 0px;
+    }
+  }
+  &__info-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+
+    font-weight: 500;
+    color: rgba(26, 31, 37, 0.8);
+
+    border-bottom: 2px solid var(--wild);
+
+    @include laptop {
+      padding: 15px;
+    }
+    @include tablet {
+      padding: 10px;
+    }
+
+    .item-icon {
+      display: block;
+      flex-shrink: 0;
+      width: 45px;
+
+      @include tablet {
+        width: 35px;
+      }
+    }
+  }
+}

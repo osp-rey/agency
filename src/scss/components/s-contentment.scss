@@ -1,0 +1,69 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-contentment {
+  &__title {
+    max-width: 615px;
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+
+    @include laptop {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include tablet {
+      gap: 15px;
+    }
+    @include tablet-min {
+      gap: 10px
+    }
+  }
+  &__item {
+    @include flex-center;
+    flex-direction: column;
+    text-align: center;
+    padding: 45px 25px;
+    background-color: var(--wild);
+    @include tablet {
+      padding: 30px 20px;
+    }
+    .item-icon {
+      display: block;
+      width: 125px;
+      @include tablet {
+        width: 100px;
+      }
+      @include tablet-min {
+        width: 80px;
+      }
+    }
+    .item-name {
+      margin-top: 30px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 100%;
+      color: rgba(26, 31, 37, 0.8);
+      @include tablet {
+        font-size: 15px;
+        margin-top: 20px;
+      }
+      @include tablet-min {
+        font-size: 14px;
+      }
+    }
+    .item-val {
+      font-weight: 600;
+      font-size: 30px;
+      line-height: 100%;
+      margin-top: 15px;
+      @include tablet {
+        font-size: 24px;
+      }
+      @include tablet-min {
+        font-size: 18px;
+      }
+    }
+  }
+}

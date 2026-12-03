@@ -1,0 +1,16 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+._scrollbar {
+  &::-webkit-scrollbar {
+    width: 2px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--secondary);
+  }
+}

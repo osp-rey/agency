@@ -1,0 +1,130 @@
+.s-specialty__wrap {
+  display: flex;
+  align-items: start;
+  gap: 50px;
+}
+
+.s-specialty__tabs {
+  flex: 1;
+}
+
+.s-specialty__item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid var(--wild);
+  transition: color 0.3s ease;
+}
+
+.s-specialty__item .item-logo {
+  display: block;
+  flex-shrink: 0;
+  width: 45px;
+}
+
+.s-specialty__item .item-name {
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+}
+
+.s-specialty__item .item-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+  color: rgba(26, 31, 37, 0.8);
+  transition: color 0.3s ease;
+}
+
+.s-specialty__item .item-btn i {
+  font-size: 20px;
+  flex-shrink: 0;
+  color: var(--secondary);
+}
+
+.s-specialty__main {
+  position: sticky;
+  top: 20px;
+  flex: 0 1 675px;
+}
+
+.s-specialty__img {
+  display: block;
+  width: 100%;
+}
+
+.s-specialty__main-btn {
+  margin-top: 20px;
+  width: 100%;
+}
+
+@media (max-width: 1365px) {
+  .s-specialty__wrap {
+    gap: 30px;
+  }
+
+  .s-specialty__item {
+    padding: 15px;
+  }
+
+  .s-specialty__item .item-logo {
+    width: 40px;
+  }
+
+  .s-specialty__item .item-name {
+    font-size: 20px;
+  }
+
+  .s-specialty__main {
+    flex-basis: 500px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-specialty__wrap {
+    flex-wrap: wrap;
+  }
+
+  .s-specialty__main {
+    position: static;
+    flex: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-specialty__item {
+    padding: 12px 0px;
+    gap: 12px;
+  }
+
+  .s-specialty__item .item-name {
+    font-size: 18px;
+  }
+
+  .s-specialty__item .item-btn i {
+    font-size: 16px;
+  }
+}
+
+@media (any-hover: hover) {
+  .s-specialty__item:hover {
+    color: var(--primary);
+  }
+
+  .s-specialty__item .item-btn:hover {
+    color: var(--secondary);
+  }
+}
+
+@media (hover: none) {
+  .s-specialty__item:active {
+    color: var(--primary);
+  }
+
+  .s-specialty__item .item-btn:active {
+    color: var(--secondary);
+  }
+}

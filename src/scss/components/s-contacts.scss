@@ -1,0 +1,56 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-contacts {
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    @include laptop-middle {
+      gap: 30px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include tablet-min {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+  &__item {
+    .item-name {
+      color: var(--manatee);
+      font-size: 15px;
+      margin-bottom: 15px;
+    }
+    .item-tel {
+      font-weight: 500;
+      font-size: 28px;
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--secondary);
+      }
+      @include laptop-min {
+        font-size: 24px;
+      }
+    }
+    .item-text {
+      font-size: 20px;
+      @include tablet {
+        font-size: 18px;
+      }
+    }
+  }
+  &__map {
+    background-color: var(--wild);
+    height: 460px;
+    width: 100%;
+    margin-top: 50px;
+    @include laptop-middle {
+      margin-top: 40px;
+      height: 400px;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+      height: 360px;
+    }
+  }
+}
